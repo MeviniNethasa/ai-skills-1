@@ -12,11 +12,13 @@ A skill is a folder with one `SKILL.md` file that tells an agent what a task is,
 |---|---|
 | [`grill-before-coding`](skills/grill-before-coding/SKILL.md) | Clarifies requirements, edge cases, files, and done criteria with focused questions before coding |
 | [`issue-to-pr`](skills/issue-to-pr/SKILL.md) | Turns a clear issue into a branch, small commits, and a pull request description |
+| [`split-commits`](skills/split-commits/SKILL.md) | Splits uncommitted changes or a large commit into smaller, logical commits with clear messages while protecting Git history |
 | [`explain-this-repo`](skills/explain-this-repo/SKILL.md) | Gives a new contributor a short, evidence-based tour of a repository and where to start |
 | [`summarize-meeting`](skills/summarize-meeting/SKILL.md) | Turns meeting notes into a summary with decisions, action items, and open questions |
 | [`write-unit-tests`](skills/write-unit-tests/SKILL.md) | Adds focused unit tests for existing code using the project's current test setup |
 | [`add-past-event`](skills/add-past-event/SKILL.md) | Adds a finished event or new poster to the sliitwif Past Events section and prepares a pull request |
 | [`release-notes`](skills/release-notes/SKILL.md) | Writes plain-language release notes from merged pull requests and credits contributors |
+| [`good-first-issue-writer`](skills/good-first-issue-writer/SKILL.md) | Turns a rough idea or bug note into a beginner-friendly GitHub issue with verified file paths and hints |
 
 Want a skill that is not here yet? Check the [open skill requests](https://github.com/sliitwomeninfoss/ai-skills/issues?q=is%3Aissue+is%3Aopen+label%3Askill-request) or open a new one.
 
